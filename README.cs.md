@@ -8,7 +8,7 @@ Hra o přežití s pohledem shora, která se odehrává v Jičíně. Prozkoumáv
 
 **Soubor hry:** [index.html](index.html). Na GitHubu klikni na **Download raw file** a stažený soubor otevři v prohlížeči. Hru můžeš stáhnout i jako ZIP níže.
 
-1. [Stáhni nejnovější ZIP](https://github.com/kebbskykebab-design/jicin-zombie-survival/archive/refs/heads/main.zip). Účet na GitHubu nepotřebuješ.
+1. [Stáhni nejnovější ZIP](https://github.com/pepamdev/jicin-zombie-survival/archive/refs/heads/main.zip). Účet na GitHubu nepotřebuješ.
 2. ZIP rozbal a otevři `index.html` v prohlížeči.
 
 ## Spuštění na Linuxu
